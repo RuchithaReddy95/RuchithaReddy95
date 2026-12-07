@@ -55,7 +55,7 @@ I enjoy exploring new concepts, experimenting with code, and turning what I lear
 
 - **Email:** [ruchitha43342@gmail.com](mailto:ruchitha43342@gmail.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ruchitha-settipalli/)
-- **GitHub:** [Explore my repositories](https://github.com/SettipalliRuchithaReddy95)
+- **GitHub:** [Explore my repositories](https://github.com/RuchithaReddy95)
 
 ---
 
